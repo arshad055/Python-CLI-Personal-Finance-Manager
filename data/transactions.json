@@ -1,0 +1,11 @@
+[
+  {
+    "transaction_id": 3,
+    "title": "arshad",
+    "amount": 10000.0,
+    "category": "Local",
+    "transaction_type": "expense",
+    "date": "20-01-2001",
+    "note": "gpt"
+  }
+]
