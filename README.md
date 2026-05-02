@@ -53,7 +53,10 @@ This project was developed collaboratively:
 https://github.com/zarifcse/Python-Mid-Project-Spring-25-26
 
 ---
+## Demo
 
+![CLI Output](screenshot_CLI.png)
+<img width="1327" height="772" alt="Screenshot_CLI" src="https://github.com/user-attachments/assets/c7774356-760b-4237-897e-cb1dae580dae" />
 ## Note
 This repository is a personal version created for learning and portfolio purposes, with proper credit to the original contributor.
 
